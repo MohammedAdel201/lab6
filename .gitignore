@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.db
+*.db-*
+*.tmp
+outbox.txt
+timetable.json
+attempts.json
+idempotency_store.json
+main_backup.py
